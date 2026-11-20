@@ -1,0 +1,27 @@
+{
+  "name": "zapret-orchestrator",
+  "version": "1.0.0",
+  "description": "Production-grade cross-platform TSPU / DPI bypass orchestrator. Auto-manages WinDivert, ByeDPI, NFQWS strategies, live healthcheck & ISP-adaptive rule engine.",
+  "main": "src/index.js",
+  "bin": {
+    "zapret-orc": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/orchestrator.test.js"
+  },
+  "keywords": [
+    "zapret",
+    "nfqws",
+    "goodbyedpi",
+    "byedpi",
+    "dpi-bypass",
+    "tspu",
+    "rkn",
+    "censorship-circumvention",
+    "windivert",
+    "orchestrator"
+  ],
+  "author": "markankamaransheogarat-sys",
+  "license": "MIT"
+}
